@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #111;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+.verse-page, .index-page { display: grid; place-items: center; padding: 2rem 1.25rem; }
+main { width: min(100%, 38rem); text-align: center; }
+.cross { display: block; position: relative; width: 1.15rem; height: 2rem; margin: 0 auto 2.4rem; }
+.cross::before, .cross::after { content: ""; position: absolute; background: currentColor; }
+.cross::before { width: 2px; height: 100%; left: calc(50% - 1px); top: 0; }
+.cross::after { width: 1.15rem; height: 2px; left: 0; top: 0.55rem; }
+h1 { font-size: clamp(1.1rem, 4vw, 1.35rem); font-weight: 400; letter-spacing: .04em; margin: 0 0 2rem; }
+.verse-text { white-space: pre-line; font-size: clamp(1.45rem, 5vw, 2.2rem); line-height: 1.55; margin: 0 auto 2rem; }
+.reference { font: 0.9rem/1.4 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.translation, .copyright { font: .72rem/1.6 system-ui, sans-serif; color: #555; }
+.translation { margin-top: .7rem; }
+.copyright { margin: 3.5rem auto 0; max-width: 34rem; }
+.index-page main { max-width: 26rem; }
+.index-page .cross { margin-bottom: 1.5rem; }
+.index-page h1 { margin-bottom: 1.5rem; }
+nav { display: grid; gap: .65rem; }
+nav a { color: inherit; font: .95rem/1.4 system-ui, sans-serif; padding: .45rem; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+@media (max-width: 480px) { .verse-page { padding: 1.5rem; } .copyright { margin-top: 2.5rem; } }

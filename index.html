@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Verses</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="index-page">
+  <main>
+    <span class="cross" aria-hidden="true"></span>
+    <h1>Verses</h1>
+    <nav id="verse-list" aria-label="Bible verses"></nav>
+  </main>
+  <script src="verses.js"></script>
+  <script>
+    const list = document.getElementById('verse-list');
+    Object.entries(VERSES).forEach(([slug, verse]) => {
+      const link = document.createElement('a');
+      link.href = `${slug}/`;
+      link.textContent = verse.reference;
+      list.append(link);
+    });
+  </script>
+</body>
+</html>
