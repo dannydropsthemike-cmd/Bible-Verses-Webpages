@@ -9,5 +9,6 @@ const VERSES = {
   "matthew-28-19": { reference: "Matthew 28:19", text: "Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit." },
   "romans-12-2": { reference: "Romans 12:2", text: "Do not conform to the pattern of this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what God’s will is—his good, pleasing and perfect will." },
   "psalm-23": { reference: "Psalm 23", text: "The Lord is my shepherd, I lack nothing.\n\nHe makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul. He guides me along the right paths for his name’s sake.\n\nEven though I walk through the darkest valley, I will fear no evil, for you are with me; your rod and your staff, they comfort me.\n\nYou prepare a table before me in the presence of my enemies. You anoint my head with oil; my cup overflows.\n\nSurely your goodness and love will follow me all the days of my life, and I will dwell in the house of the Lord forever." },
-  "acts-5-39": { reference: "Acts 5:39", text: "But if it is from God, you will not be able to stop these men; you will only find yourselves fighting against God." }
+  "acts-5-39": { reference: "Acts 5:39", text: "But if it is from God, you will not be able to stop these men; you will only find yourselves fighting against God." },
+  "hebrews-13-6": { reference: "Hebrews 13:6", text: "So we say with confidence, “The Lord is my helper; I will not be afraid. What can mere mortals do to me?”" }
 };
